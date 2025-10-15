@@ -1,0 +1,14 @@
+en consola:
+    npm i express mongoose dotenv cors
+    express = express generator
+    mongoose = mongodb
+    dotenv = archivo de configurariones del servidor de base de datos
+    cors = cross-over reference system, conectar el servidor con uno externo a la base de datos
+
+en package.json:
+    en scripts:
+        "dev": "nodemon server.js",
+        "start": "node server.js"
+
+crear carpetas de config, controllers, models, routes
+crear archivos: .env, server.js, config/db.js, controllers/studentController.js, models/Student.js, routes/students.js
